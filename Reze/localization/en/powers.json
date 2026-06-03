@@ -1,0 +1,45 @@
+{
+    "REZE_POWER_BOMB_POWER.title": "Bomb",
+    "REZE_POWER_BOMB_POWER.description": "At the start of your next turn, deal [red]X[/red] [b]HP loss[/b] to the owner and remove.",
+    "REZE_POWER_BOMB_POWER.smartDescription": "At the start of your next turn, deal [blue]{Amount}[/blue] [b]HP loss[/b] to the owner and remove.",
+
+    "REZE_POWER_BOMB_DEMON_POWER.title": "Bomb Demonization",
+    "REZE_POWER_BOMB_DEMON_POWER.description": "On enter and at the start of each of your turns, trigger [gold]Bombardment Reveal[/gold].",
+    "REZE_POWER_BOMB_DEMON_POWER.smartDescription": "On enter and at the start of each of your turns, trigger [gold]Bombardment Reveal[/gold].",
+
+    "REZE_POWER_BOMBARDMENT_POWER.title": "Bombardment",
+    "REZE_POWER_BOMBARDMENT_POWER.description": "[gold]Bomb[/gold] stacks applied via Skills are increased by X.\nRemoved when leaving [gold]Bomb Demonization[/gold].",
+    "REZE_POWER_BOMBARDMENT_POWER.smartDescription": "[gold]Bomb[/gold] stacks applied via Skills are increased by [blue]{Amount}[/blue].\nRemoved when leaving [gold]Bomb Demonization[/gold].",
+
+    "REZE_POWER_IDENTITY_EXPOSED_POWER.title": "Identity Exposed",
+    "REZE_POWER_IDENTITY_EXPOSED_POWER.description": "While in [gold]Bomb Demonization[/gold], [red]attack damage[/red] you take is increased by 50%×stacks.\nRemoved when leaving [gold]Bomb Demonization[/gold].",
+    "REZE_POWER_IDENTITY_EXPOSED_POWER.smartDescription": "While in [gold]Bomb Demonization[/gold], [red]attack damage[/red] you take is increased by 50%×[blue]{Amount}[/blue].\nRemoved when leaving [gold]Bomb Demonization[/gold].",
+
+    "REZE_POWER_MOUSE_IN_CITY_POWER.title": "Mouse in the City",
+    "REZE_POWER_MOUSE_IN_CITY_POWER.description": "Next time you enter [gold]Bomb Demonization[/gold], gain additional [gold]Identity Exposed[/gold] equal to stacks, then remove.",
+    "REZE_POWER_MOUSE_IN_CITY_POWER.smartDescription": "Next time you enter [gold]Bomb Demonization[/gold], gain [blue]{Amount}[/blue] additional [gold]Identity Exposed[/gold], then remove.",
+
+    "REZE_POWER_FIREWORKS_FESTIVAL_POWER.title": "Fireworks Festival",
+    "REZE_POWER_FIREWORKS_FESTIVAL_POWER.description": "When you enter [gold]Bomb Demonization[/gold], apply [gold]Bomb[/gold] and [gold]Weak[/gold] to ALL enemies.\nWhen you leave [gold]Bomb Demonization[/gold], draw 2 cards.",
+    "REZE_POWER_FIREWORKS_FESTIVAL_POWER.smartDescription": "When you enter [gold]Bomb Demonization[/gold], apply [blue]{Bomb}[/blue] [gold]Bomb[/gold] and [blue]{Weak}[/blue] [gold]Weak[/gold] to ALL enemies.\nWhen you leave [gold]Bomb Demonization[/gold], draw 2 cards.",
+
+    "REZE_POWER_OVERSATURATED_BOMBARDMENT_POWER.title": "Oversaturated Bombardment",
+    "REZE_POWER_OVERSATURATED_BOMBARDMENT_POWER.description": "While in [gold]Bomb Demonization[/gold], trigger [gold]Bombardment Reveal[/gold] 1 additional time each turn.",
+    "REZE_POWER_OVERSATURATED_BOMBARDMENT_POWER.smartDescription": "While in [gold]Bomb Demonization[/gold], trigger [gold]Bombardment Reveal[/gold] 1 additional time each turn.",
+
+    "REZE_POWER_ARSENAL_FORM_POWER.title": "Arsenal Form",
+    "REZE_POWER_ARSENAL_FORM_POWER.description": "While in [gold]Bomb Demonization[/gold], [gold]Identity Exposed[/gold] no longer causes extra damage. [gold]Bombardment[/gold] bonus Bomb stacks are doubled.",
+    "REZE_POWER_ARSENAL_FORM_POWER.smartDescription": "While in [gold]Bomb Demonization[/gold], [gold]Identity Exposed[/gold] no longer causes extra damage. [gold]Bombardment[/gold] bonus Bomb stacks are doubled.",
+
+    "REZE_POWER_ANGEL_LOCK_POWER.title": "Angel Lock",
+    "REZE_POWER_ANGEL_LOCK_POWER.description": "Lose 1 stack at end of turn. When stacks reach 0, the holder [red]dies[/red].",
+    "REZE_POWER_ANGEL_LOCK_POWER.smartDescription": "Lose 1 stack at end of turn. When stacks reach 0, the holder [red]dies[/red]. Currently [blue]{Amount}[/blue] stack(s).",
+
+    "REZE_POWER_WIND_AND_RAIN_OBEY_POWER.title": "Wind and Rain Obey",
+    "REZE_POWER_WIND_AND_RAIN_OBEY_POWER.description": "This turn, [gold]Skills[/gold] cost 1 less. Whenever you play a [gold]Skill[/gold], gain Block. Removed at end of turn.",
+    "REZE_POWER_WIND_AND_RAIN_OBEY_POWER.smartDescription": "This turn, [gold]Skills[/gold] cost 1 less. Whenever you play a [gold]Skill[/gold], gain [blue]{Amount}[/blue] Block. Removed at end of turn.",
+
+    "REZE_POWER_HEART_OF_BOMB_DEMON_POWER.title": "Heart of the Bomb Demon",
+    "REZE_POWER_HEART_OF_BOMB_DEMON_POWER.description": "Whenever you play a card, apply (2 + [gold]power stacks[/gold]) [gold]Bomb[/gold] to ALL enemies. Gain 1 stack at end of turn.",
+    "REZE_POWER_HEART_OF_BOMB_DEMON_POWER.smartDescription": "Whenever you play a card, apply (2 + [blue]{Amount}[/blue]) [gold]Bomb[/gold] to ALL enemies. Gain 1 stack at end of turn."
+}

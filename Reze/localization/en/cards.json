@@ -1,0 +1,102 @@
+{
+    "REZE_CARD_REZE_STRIKE.title": "BOOM",
+    "REZE_CARD_REZE_STRIKE.description": "Deal {Damage:diff()} damage. Apply {Bomb:diff()} [gold]Bomb[/gold].",
+
+    "REZE_CARD_REZE_DEFEND.title": "Defend",
+    "REZE_CARD_REZE_DEFEND.description": "Gain {Block:diff()} Block.",
+
+    "REZE_CARD_PULL_THE_PIN.title": "Pull the Pin",
+    "REZE_CARD_PULL_THE_PIN.description": "Enter [gold]Bomb Demonization[/gold].",
+
+    "REZE_CARD_FIREWORKS_FESTIVAL.title": "Fireworks Festival",
+    "REZE_CARD_FIREWORKS_FESTIVAL.description": "When you enter [gold]Bomb Demonization[/gold], apply {Bomb:diff()} [gold]Bomb[/gold] and {Weak:diff()} [gold]Weak[/gold] to ALL enemies.\nWhen you leave [gold]Bomb Demonization[/gold], draw 2 cards.",
+
+    "REZE_CARD_RUN_AWAY.title": "Run Away",
+    "REZE_CARD_RUN_AWAY.description": "Exit [gold]Bomb Demonization[/gold].\nGain {Block:diff()} Block.",
+
+    "REZE_CARD_VANISH_INTO_THE_RAIN.title": "Vanish into the Rain",
+    "REZE_CARD_VANISH_INTO_THE_RAIN.description": "Exit [gold]Bomb Demonization[/gold].\nGain {Block:diff()} Block.\nApply 1 [red]Weak[/red] to ALL enemies.",
+
+    "REZE_CARD_SMALL_BOMB.title": "Small Bomb",
+    "REZE_CARD_SMALL_BOMB.description": "Apply {Bomb:diff()} [gold]Bomb[/gold].",
+
+    "REZE_CARD_SAFE_DISTANCE.title": "Safe Distance",
+    "REZE_CARD_SAFE_DISTANCE.description": "Gain {Block:diff()} Block.\nIf any enemy has [gold]Bomb[/gold], gain {BonusBlock:diff()} additional Block.",
+
+    "REZE_CARD_NIGHT_CRASH.title": "Night Crash",
+    "REZE_CARD_NIGHT_CRASH.description": "Apply {Bomb:diff()} [gold]Bomb[/gold] to ALL enemies.\nNext turn gain 1 Energy.",
+
+    "REZE_CARD_BOO_M.title": "BooM",
+    "REZE_CARD_BOO_M.description": "Deal damage equal to the target's [gold]Bomb[/gold] stacks.",
+
+    "REZE_CARD_BOMB_PUNCH.title": "Bomb Punch",
+    "REZE_CARD_BOMB_PUNCH.description": "Deal {Damage:diff()} damage. Apply {Bomb:diff()} [gold]Bomb[/gold].\nIf in [gold]Bomb Demonization[/gold], apply {BonusBomb:diff()} additional stacks.",
+
+    "REZE_CARD_PHONE_BOOTH.title": "Phone Booth",
+    "REZE_CARD_PHONE_BOOTH.description": "Exit [gold]Bomb Demonization[/gold]. Gain {Block:diff()} Block.\nEnd your turn.",
+
+    "REZE_CARD_CHAIN_REACTION.title": "Chain Reaction",
+    "REZE_CARD_CHAIN_REACTION.description": "Deal {Damage:diff()} damage {Hits:diff()} times.\nEach hit applies {Bomb:diff()} [gold]Bomb[/gold].",
+
+    "REZE_CARD_TIME_BOMB.title": "Time Bomb",
+    "REZE_CARD_TIME_BOMB.description": "Apply {Bomb:diff()} [gold]Bomb[/gold].",
+
+    "REZE_CARD_SECOND_GEAR.title": "Second Gear",
+    "REZE_CARD_SECOND_GEAR.description": "Draw {Draw:diff()} card(s).\nIf in [gold]Bomb Demonization[/gold], draw {BonusDraw:diff()} additional card(s) and gain {Block:diff()} Block.",
+
+    "REZE_CARD_SHOW_OF_STRENGTH.title": "Show of Strength",
+    "REZE_CARD_SHOW_OF_STRENGTH.description": "Deal {Damage:diff()} damage to ALL enemies.\nApply {Bomb:diff()} [gold]Bomb[/gold] to ALL enemies.\nIf an enemy is [red]Weakened[/red], apply {BonusBomb:diff()} additional stacks to that enemy.",
+
+    "REZE_CARD_SOVIET_CHOKEHOLD.title": "Soviet Chokehold",
+    "REZE_CARD_SOVIET_CHOKEHOLD.description": "[red]Unplayable[/red] if you have [gold]Identity Exposed[/gold].\nDeal {Damage:diff()} damage.",
+
+    "REZE_CARD_FUSE_PULLED_BY_WIND.title": "Fuse Pulled by Wind",
+    "REZE_CARD_FUSE_PULLED_BY_WIND.description": "Draw 3 cards.\nFor each [gold]Skill[/gold] drawn, apply {Bomb:diff()} [gold]Bomb[/gold] to a random enemy.",
+
+    "REZE_CARD_REMATCH.title": "Rematch",
+    "REZE_CARD_REMATCH.description": "Enter [gold]Bomb Demonization[/gold].\nLose {HpLoss:diff()} HP.",
+
+    "REZE_CARD_HOW_WE_FIGHT.title": "How We Fight",
+    "REZE_CARD_HOW_WE_FIGHT.description": "Apply {Bomb:diff()} [gold]Bomb[/gold] to yourself. Gain {Dex:diff()} [gold]Dexterity[/gold].",
+
+    "REZE_CARD_FOLLOW_UP_BLAST.title": "Follow-up Blast",
+    "REZE_CARD_FOLLOW_UP_BLAST.description": "If the target has [gold]Bomb[/gold], apply {Bomb:diff()} [gold]Bomb[/gold].",
+
+    "REZE_CARD_POINT_BLANK_ASSAULT.title": "Point-blank Assault",
+    "REZE_CARD_POINT_BLANK_ASSAULT.description": "Deal {Damage:diff()} damage.\nDeal additional damage equal to half the enemy's [gold]Bomb[/gold] stacks.",
+
+    "REZE_CARD_CLASSMATES_AT_THE_POOL.title": "Classmates at the Pool",
+    "REZE_CARD_CLASSMATES_AT_THE_POOL.description": "Remove all [gold]Identity Exposed[/gold] stacks. For each stack removed, gain {Block:diff()} Block.\nExit [gold]Bomb Demonization[/gold].",
+
+    "REZE_CARD_OVERSATURATED_BOMBARDMENT.title": "Oversaturated Bombardment",
+    "REZE_CARD_OVERSATURATED_BOMBARDMENT.description": "While in [gold]Bomb Demonization[/gold], trigger [gold]Bombardment[/gold] 1 additional time each turn.\nWhen played, gain {Vulnerable:diff()} [red]Vulnerable[/red].",
+
+    "REZE_CARD_NUCLEAR_BOMB.title": "Nuclear Bomb",
+    "REZE_CARD_NUCLEAR_BOMB.description": "Apply {Bomb:diff()} [gold]Bomb[/gold] to ALL enemies.\nExit [gold]Bomb Demonization[/gold].",
+
+    "REZE_CARD_WIND_AND_RAIN_OBEY.title": "Wind and Rain Obey",
+    "REZE_CARD_WIND_AND_RAIN_OBEY.description": "This turn, Skills cost 1 less.\nWhenever you play a Skill, gain {Block:diff()} Block.",
+
+    "REZE_CARD_ARSENAL_FORM.title": "Arsenal Form",
+    "REZE_CARD_ARSENAL_FORM.description": "Enter [gold]Bomb Demonization[/gold].\nWhile in demonization, [gold]Identity Exposed[/gold] no longer causes you to take extra damage.\n[gold]Bombardment[/gold] doubles the bonus Bomb stacks applied.",
+
+    "REZE_CARD_WARS_CHOSEN.title": "War's Chosen",
+    "REZE_CARD_WARS_CHOSEN.description": "Choose an enemy. If its intent is Attack, add a [gold]War Weapon[/gold] to your hand.",
+
+    "REZE_CARD_JANE_DOE.title": "Jane Doe",
+    "REZE_CARD_JANE_DOE.description": "Gain {Energy:diff()} Energy. Draw {Draw:diff()} cards.\nShuffle {StatusCount:diff()} [gold]Run![/gold] into your draw pile.\nGain {StatusCount:diff()} [gold]Angel Lock[/gold].",
+
+    "REZE_CARD_IMPLOSION.title": "Implosion",
+    "REZE_CARD_IMPLOSION.description": "Multiply all [gold]Bomb[/gold] stacks on every enemy by {Multiplier:diff()}.",
+
+    "REZE_CARD_RUN.title": "Run!",
+    "REZE_CARD_RUN.description": "Gain {StatusCount:diff()} [gold]Angel Lock[/gold].",
+
+    "REZE_CARD_WAR_WEAPON.title": "War Weapon",
+    "REZE_CARD_WAR_WEAPON.description": "Deal damage equal to the target's attack intent damage.",
+
+    "REZE_CARD_BEYOND_GRIEF_AND_JOY.title": "Beyond Grief and Joy",
+    "REZE_CARD_BEYOND_GRIEF_AND_JOY.description": "Apply {Bomb:diff()} [gold]Bomb[/gold] to ALL enemies.",
+    "REZE_CARD_HEART_OF_BOMB_DEMON.title": "Heart of the Bomb Demon",
+    "REZE_CARD_HEART_OF_BOMB_DEMON.description": "Whenever you play a card, apply (2 + [gold]power stacks[/gold]) [gold]Bomb[/gold] to ALL enemies.\nGain 1 stack at end of turn."
+}

@@ -1,0 +1,33 @@
+[gd_scene load_steps=3 format=3 uid="uid://c4dnpxxd6ldei"]
+
+[ext_resource type="Script" uid="uid://dy6y0algwm2sa" path="res://Scripts/Characters/Reze.cs" id="1_iwskh"]
+[ext_resource type="Texture2D" uid="uid://b5pay4exekawa" path="res://Reze/images/icon/Reze_character.png" id="2_ctj45"]
+
+[node name="RezeCharacter" type="Node2D"]
+script = ExtResource("1_iwskh")
+
+[node name="Visuals" type="Sprite2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(-16.999996, -187)
+scale = Vector2(0.28427735, 0.2798846)
+texture = ExtResource("2_ctj45")
+
+[node name="Bounds" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 3
+anchors_preset = 0
+offset_left = -123.0
+offset_top = -140.0
+offset_right = 113.0
+
+[node name="IntentPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -159)
+
+[node name="CenterPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -72)
+
+[node name="TalkPos" type="Marker2D" parent="."]
+unique_name_in_owner = true
+position = Vector2(0, -144)

@@ -1,0 +1,4 @@
+{
+    "REZE_KEYWORD_DETONATE.title": "引爆",
+    "REZE_KEYWORD_DETONATE.description": "触发目标身上的[red]炸弹[/red]，造成等同于被引爆[red]炸弹[/red]层数的伤害，并移除对应[red]炸弹[/red]层数。"
+}

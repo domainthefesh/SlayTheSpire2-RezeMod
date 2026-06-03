@@ -1,0 +1,10 @@
+{
+    "REZE_POTION_BOMB_POTION.title": "Bomb Potion",
+    "REZE_POTION_BOMB_POTION.description": "Apply {Bomb} [gold]Bomb[/gold] to the chosen enemy.",
+
+    "REZE_POTION_HOT_COFFEE.title": "Hot Coffee",
+    "REZE_POTION_HOT_COFFEE.description": "Exit [gold]Bomb Demonization[/gold]. Gain {Energy} Energy and {Block} Block.",
+
+    "REZE_POTION_VASSAL_BLOOD_POTION.title": "Vassal Blood Potion",
+    "REZE_POTION_VASSAL_BLOOD_POTION.description": "Enter [gold]Bomb Demonization[/gold]. Heal {HealPercent}% HP."
+}

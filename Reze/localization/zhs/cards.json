@@ -1,0 +1,102 @@
+{
+    "REZE_CARD_REZE_STRIKE.title": "打击",
+    "REZE_CARD_REZE_STRIKE.description": "造成{Damage:diff()}点伤害。给予{Bomb:diff()}层[gold]炸弹[/gold]。",
+
+    "REZE_CARD_REZE_DEFEND.title": "防御",
+    "REZE_CARD_REZE_DEFEND.description": "获得{Block:diff()}点格挡。",
+
+    "REZE_CARD_PULL_THE_PIN.title": "拉下拉环",
+    "REZE_CARD_PULL_THE_PIN.description": "进入[gold]炸弹恶魔化[/gold]。",
+
+    "REZE_CARD_FIREWORKS_FESTIVAL.title": "烟火大会",
+    "REZE_CARD_FIREWORKS_FESTIVAL.description": "进入[gold]炸弹恶魔化[/gold]时，给予所有敌人{Bomb:diff()}层[gold]炸弹[/gold]和{Weak:diff()}层[gold]虚弱[/gold]。\n每当你离开[gold]炸弹恶魔化[/gold]，抽两张牌。",
+
+    "REZE_CARD_RUN_AWAY.title": "逃脱",
+    "REZE_CARD_RUN_AWAY.description": "退出[gold]炸弹恶魔化[/gold]。\n获得{Block:diff()}点格挡。",
+
+    "REZE_CARD_VANISH_INTO_THE_RAIN.title": "学校，台风天",
+    "REZE_CARD_VANISH_INTO_THE_RAIN.description": "退出[gold]炸弹恶魔化[/gold]。\n获得{Block:diff()}点格挡。\n给予所有敌人1层[red]虚弱[/red]。",
+
+    "REZE_CARD_SMALL_BOMB.title": "小炸弹",
+    "REZE_CARD_SMALL_BOMB.description": "给予{Bomb:diff()}层[gold]炸弹[/gold]。",
+
+    "REZE_CARD_SAFE_DISTANCE.title": "安全距离",
+    "REZE_CARD_SAFE_DISTANCE.description": "获得{Block:diff()}点格挡。\n若任意敌人有[gold]炸弹[/gold]，额外获得{BonusBlock:diff()}点格挡。",
+
+    "REZE_CARD_NIGHT_CRASH.title": "夜逐",
+    "REZE_CARD_NIGHT_CRASH.description": "给予所有敌人{Bomb:diff()}层[gold]炸弹[/gold]。\n下回合获得1点能量。",
+
+    "REZE_CARD_BOO_M.title": "嘭！",
+    "REZE_CARD_BOO_M.description": "造成等同于目标[gold]炸弹[/gold]层数的伤害。",
+
+    "REZE_CARD_BOMB_PUNCH.title": "炸弹拳",
+    "REZE_CARD_BOMB_PUNCH.description": "造成{Damage:diff()}点伤害。给予{Bomb:diff()}层[gold]炸弹[/gold]。\n若处于[gold]炸弹恶魔化[/gold]，额外给予{BonusBomb:diff()}层。",
+
+    "REZE_CARD_PHONE_BOOTH.title": "电话亭",
+    "REZE_CARD_PHONE_BOOTH.description": "退出[gold]炸弹恶魔化[/gold]。获得{Block:diff()}点格挡。\n结束本回合。",
+
+    "REZE_CARD_CHAIN_REACTION.title": "连锁反应",
+    "REZE_CARD_CHAIN_REACTION.description": "造成{Damage:diff()}点伤害{Hits:diff()}次。\n每次给予目标{Bomb:diff()}层[gold]炸弹[/gold]。",
+
+    "REZE_CARD_TIME_BOMB.title": "定时炸弹",
+    "REZE_CARD_TIME_BOMB.description": "给予目标{Bomb:diff()}层[gold]炸弹[/gold]。",
+
+    "REZE_CARD_SECOND_GEAR.title": "二段加速",
+    "REZE_CARD_SECOND_GEAR.description": "抽{Draw:diff()}张牌。\n若处于[gold]炸弹恶魔化[/gold]，额外抽{BonusDraw:diff()}张牌，并获得{Block:diff()}点格挡。",
+
+    "REZE_CARD_SHOW_OF_STRENGTH.title": "展示实力",
+    "REZE_CARD_SHOW_OF_STRENGTH.description": "对所有敌人造成{Damage:diff()}点伤害。\n给予所有敌人{Bomb:diff()}层[gold]炸弹[/gold]。\n若其中某个敌人处于[red]虚弱[/red]状态，单独额外给予该敌人{BonusBomb:diff()}层。",
+
+    "REZE_CARD_SOVIET_CHOKEHOLD.title": "苏式锁喉",
+    "REZE_CARD_SOVIET_CHOKEHOLD.description": "[red]只能[/red]在没有[gold]身份暴露[/gold]时打出。\n对敌人造成{Damage:diff()}点伤害。",
+
+    "REZE_CARD_FUSE_PULLED_BY_WIND.title": "引线随风拉开",
+    "REZE_CARD_FUSE_PULLED_BY_WIND.description": "抽三张牌。\n每抽到一张[gold]技能牌[/gold]，对随机敌人给予{Bomb:diff()}层[gold]炸弹[/gold]。",
+
+    "REZE_CARD_REMATCH.title": "二番战",
+    "REZE_CARD_REMATCH.description": "进入[gold]炸弹恶魔化[/gold]。\n失去{HpLoss:diff()}点生命值。",
+
+    "REZE_CARD_HOW_WE_FIGHT.title": "我们的战斗方式",
+    "REZE_CARD_HOW_WE_FIGHT.description": "给予自身{Bomb:diff()}层[gold]炸弹[/gold]，获得{Dex:diff()}点[gold]敏捷[/gold]。",
+
+    "REZE_CARD_FOLLOW_UP_BLAST.title": "追加爆破",
+    "REZE_CARD_FOLLOW_UP_BLAST.description": "若目标有[gold]炸弹[/gold]，给予{Bomb:diff()}层[gold]炸弹[/gold]。",
+
+    "REZE_CARD_POINT_BLANK_ASSAULT.title": "近身暴打",
+    "REZE_CARD_POINT_BLANK_ASSAULT.description": "造成{Damage:diff()}点伤害。\n额外造成相当于敌人[gold]炸弹[/gold]层数一半的伤害。",
+
+    "REZE_CARD_CLASSMATES_AT_THE_POOL.title": "学校，泳池，同级生",
+    "REZE_CARD_CLASSMATES_AT_THE_POOL.description": "移除所有[gold]身份暴露[/gold]层数。每移除1层，获得{Block:diff()}点格挡。\n退出[gold]炸弹恶魔化[/gold]。",
+
+    "REZE_CARD_OVERSATURATED_BOMBARDMENT.title": "过饱和轰炸",
+    "REZE_CARD_OVERSATURATED_BOMBARDMENT.description": "当你处于[gold]炸弹恶魔化[/gold]时，每回合额外触发1次[gold]轰炸显形[/gold]。\n打出时，使自身获得{Vulnerable:diff()}层[red]易伤[/red]。",
+
+    "REZE_CARD_NUCLEAR_BOMB.title": "核弹",
+    "REZE_CARD_NUCLEAR_BOMB.description": "给予所有敌人{Bomb:diff()}层[gold]炸弹[/gold]。\n退出[gold]炸弹恶魔化[/gold]。",
+
+    "REZE_CARD_WIND_AND_RAIN_OBEY.title": "风雨为仆",
+    "REZE_CARD_WIND_AND_RAIN_OBEY.description": "本回合[gold]技能牌[/gold]的能耗-1。\n每打出一张[gold]技能牌[/gold]，获得{Block:diff()}点格挡。",
+
+    "REZE_CARD_ARSENAL_FORM.title": "兵器形态",
+    "REZE_CARD_ARSENAL_FORM.description": "进入[gold]炸弹恶魔化[/gold]。\n在恶魔化状态下，[gold]身份暴露[/gold]不再使你受到额外伤害。\n[gold]轰炸[/gold]基于层数增加的炸弹变为2倍。",
+
+    "REZE_CARD_WARS_CHOSEN.title": "战争眷属",
+    "REZE_CARD_WARS_CHOSEN.description": "选中一名敌人，若其意图为攻击，将一张[gold]战争兵器[/gold]加入手牌。",
+
+    "REZE_CARD_JANE_DOE.title": "无名氏",
+    "REZE_CARD_JANE_DOE.description": "获得{Energy:diff()}点能量，抽{Draw:diff()}张牌。\n将{StatusCount:diff()}张[gold]快跑！[/gold]洗入抽牌堆。\n给予自身{StatusCount:diff()}层[gold]天使锁定[/gold]。",
+
+    "REZE_CARD_IMPLOSION.title": "聚爆",
+    "REZE_CARD_IMPLOSION.description": "将所有敌人身上的[gold]炸弹[/gold]层数翻{Multiplier:diff()}倍。",
+
+    "REZE_CARD_RUN.title": "快跑！",
+    "REZE_CARD_RUN.description": "获得{StatusCount:diff()}层[gold]天使锁定[/gold]。",
+
+    "REZE_CARD_WAR_WEAPON.title": "战争兵器",
+    "REZE_CARD_WAR_WEAPON.description": "造成等同于目标攻击意图数值的伤害。",
+
+    "REZE_CARD_BEYOND_GRIEF_AND_JOY.title": "此生再无悲喜",
+    "REZE_CARD_BEYOND_GRIEF_AND_JOY.description": "给予所有敌人{Bomb:diff()}层[gold]炸弹[/gold]。",
+    "REZE_CARD_HEART_OF_BOMB_DEMON.title": "炸弹恶魔的心脏",
+    "REZE_CARD_HEART_OF_BOMB_DEMON.description": "每打出一张牌，给予所有敌人（2+[gold]能力层数[/gold]）层[gold]炸弹[/gold]。\n回合结束时增加一层。"
+}

@@ -1,0 +1,26 @@
+{
+    "REZE_RELIC_BOMB_STARTER.title": "Bomb Launcher",
+    "REZE_RELIC_BOMB_STARTER.description": "At the start of the second turn of combat, apply [blue]{Bomb}[/blue] [gold]Bomb[/gold] to a random enemy.",
+    "REZE_RELIC_BOMB_STARTER.flavor": "IRIS OUT",
+
+    "REZE_RELIC_DAISY_FLOWER.title": "Daisy Flower",
+    "REZE_RELIC_DAISY_FLOWER.description": "After [blue]{BattleCount}[/blue] combats, gain an [gold]Uncommon relic[/gold]. Then this relic is disabled.",
+    "REZE_RELIC_DAISY_FLOWER.flavor": "",
+
+    "REZE_RELIC_DEMONS_TONGUE.title": "Demon's Tongue",
+    "REZE_RELIC_DEMONS_TONGUE.description": "At the start of combat, enter [gold]Bomb Demonization[/gold].",
+    "REZE_RELIC_DEMONS_TONGUE.flavor": "",
+
+    "REZE_RELIC_FUTURE_DEVIL.title": "Future Devil",
+    "REZE_RELIC_FUTURE_DEVIL.description": "Upon pickup, lose [red]{MaxHPLoss}[/red] max HP. At the start of each combat, if no cards have been played, gain an extra turn.",
+    "REZE_RELIC_FUTURE_DEVIL.flavor": "",
+
+    "REZE_RELIC_POCHITA.title": "Pochita",
+    "REZE_RELIC_POCHITA.description": "At the start of each combat, choose any number of cards from your hand to [gold]Exhaust[/gold].",
+    "REZE_RELIC_POCHITA.selectionScreenPrompt": "Exhaust any number of cards.",
+    "REZE_RELIC_POCHITA.flavor": "",
+
+    "REZE_RELIC_EXPLOSIVE_BODY.title": "Explosive Body",
+    "REZE_RELIC_EXPLOSIVE_BODY.description": "On turns 2, 3, and 4 of each combat, apply [blue]{Bomb}[/blue] [gold]Bomb[/gold] to ALL enemies.",
+    "REZE_RELIC_EXPLOSIVE_BODY.flavor": ""
+}

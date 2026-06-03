@@ -1,0 +1,46 @@
+[gd_scene load_steps=2 format=3 uid="uid://db334mq6cudr8"]
+
+[ext_resource type="Texture2D" uid="uid://dj5jljg2owd2g" path="res://Reze/images/icon/Reze_sleep.png" id="1_4gate"]
+
+[node name="TestCharacterRestSite" type="Node2D"]
+
+[node name="ControlRoot" type="Control" parent="."]
+layout_mode = 3
+anchors_preset = 0
+
+[node name="SelectionReticle" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -153.0
+offset_top = -350.0
+offset_right = 267.0
+offset_bottom = 320.0
+
+[node name="Hitbox" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -155.0
+offset_top = -165.0
+offset_right = 154.0
+offset_bottom = 166.0
+
+[node name="ThoughtBubbleRight" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = 121.0
+offset_top = -125.0
+offset_right = 121.0
+offset_bottom = -125.0
+
+[node name="ThoughtBubbleLeft" type="Control" parent="ControlRoot"]
+unique_name_in_owner = true
+anchors_preset = 0
+offset_left = -113.0
+offset_top = -95.0
+offset_right = -113.0
+offset_bottom = -95.0
+
+[node name="RezeSleep" type="Sprite2D" parent="."]
+position = Vector2(557.25, 315.75)
+scale = Vector2(1.1303711, 0.6254882)
+texture = ExtResource("1_4gate")

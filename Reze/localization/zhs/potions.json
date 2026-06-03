@@ -1,0 +1,10 @@
+{
+    "REZE_POTION_BOMB_POTION.title": "炸弹药水",
+    "REZE_POTION_BOMB_POTION.description": "给予选中的敌人{Bomb}层[gold]炸弹[/gold]。",
+
+    "REZE_POTION_HOT_COFFEE.title": "热咖啡",
+    "REZE_POTION_HOT_COFFEE.description": "退出[gold]炸弹恶魔化[/gold]。获得{Energy}点能量，{Block}点格挡。",
+
+    "REZE_POTION_VASSAL_BLOOD_POTION.title": "眷属血药",
+    "REZE_POTION_VASSAL_BLOOD_POTION.description": "进入[gold]炸弹恶魔化[/gold]。回复{HealPercent}%生命。"
+}

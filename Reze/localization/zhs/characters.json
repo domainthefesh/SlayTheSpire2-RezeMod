@@ -1,0 +1,17 @@
+{
+  "REZE_CHARACTER_REZE.aromaPrinciple": "[sine][pink]……电次，我来赴约了哦……[/pink][/sine]",
+  "REZE_CHARACTER_REZE.banter.alive.endTurnPing": "快点啦。",
+  "REZE_CHARACTER_REZE.banter.dead.endTurnPing": "没血啦~",
+  "REZE_CHARACTER_REZE.cardsModifierDescription": "蕾塞的卡牌现在会出现在奖励和商店中。",
+  "REZE_CHARACTER_REZE.cardsModifierTitle": "蕾塞卡牌",
+  "REZE_CHARACTER_REZE.description": "咖啡店打工的女孩子，真实身份是拥有炸弹恶魔心脏的苏联女特工。\n她要找到不仅是电锯的心脏，更是...?",
+  "REZE_CHARACTER_REZE.eventDeathPrevention": "电次君，其实我也没上过学……",
+  "REZE_CHARACTER_REZE.goldMonologue": "[sine]电次君，发财了耶❤[/sine]",
+  "REZE_CHARACTER_REZE.possessiveAdjective": "她的",
+  "REZE_CHARACTER_REZE.pronounObject": "她",
+  "REZE_CHARACTER_REZE.pronounPossessive": "她的",
+  "REZE_CHARACTER_REZE.pronounSubject": "她",
+  "REZE_CHARACTER_REZE.title": "蕾塞",
+  "REZE_CHARACTER_REZE.titleObject": "蕾塞",
+  "REZE_CHARACTER_REZE.unlockText": "用[pink]{Prerequisite}[/pink]进行一局游戏来解锁这个角色。"
+}
