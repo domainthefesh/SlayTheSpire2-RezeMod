@@ -1,7 +1,7 @@
 [gd_scene load_steps=3 format=3 uid="uid://c4dnpxxd6ldei"]
 
 [ext_resource type="Script" uid="uid://dy6y0algwm2sa" path="res://Scripts/Characters/Reze.cs" id="1_iwskh"]
-[ext_resource type="Texture2D" uid="uid://b5pay4exekawa" path="res://Reze/images/icon/Reze_character.png" id="2_ctj45"]
+[ext_resource type="Texture2D" uid="uid://b5pay4exekawa" path="res://Reze/images/character/Reze_character.png" id="2_ctj45"]
 
 [node name="RezeCharacter" type="Node2D"]
 script = ExtResource("1_iwskh")

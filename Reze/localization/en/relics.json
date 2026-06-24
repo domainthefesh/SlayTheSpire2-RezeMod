@@ -1,6 +1,6 @@
 {
     "REZE_RELIC_BOMB_STARTER.title": "Bomb Launcher",
-    "REZE_RELIC_BOMB_STARTER.description": "At the start of the second turn of combat, apply [blue]{Bomb}[/blue] [gold]Bomb[/gold] to a random enemy.",
+    "REZE_RELIC_BOMB_STARTER.description": "On turn 2, apply [blue]{Bomb}[/blue] [gold]Bomb[/gold] to ALL enemies and enter [gold]Bomb Demonization[/gold]. Each subsequent turn, if not in [gold]Bomb Demonization[/gold], enter it.",
     "REZE_RELIC_BOMB_STARTER.flavor": "IRIS OUT",
 
     "REZE_RELIC_DAISY_FLOWER.title": "Daisy Flower",
@@ -8,7 +8,7 @@
     "REZE_RELIC_DAISY_FLOWER.flavor": "",
 
     "REZE_RELIC_DEMONS_TONGUE.title": "Demon's Tongue",
-    "REZE_RELIC_DEMONS_TONGUE.description": "At the start of combat, enter [gold]Bomb Demonization[/gold].",
+    "REZE_RELIC_DEMONS_TONGUE.description": "The first time you apply [gold]Bomb[/gold] each combat, apply double [gold]Bomb[/gold].",
     "REZE_RELIC_DEMONS_TONGUE.flavor": "",
 
     "REZE_RELIC_FUTURE_DEVIL.title": "Future Devil",
@@ -22,5 +22,9 @@
 
     "REZE_RELIC_EXPLOSIVE_BODY.title": "Explosive Body",
     "REZE_RELIC_EXPLOSIVE_BODY.description": "On turns 2, 3, and 4 of each combat, apply [blue]{Bomb}[/blue] [gold]Bomb[/gold] to ALL enemies.",
-    "REZE_RELIC_EXPLOSIVE_BODY.flavor": ""
+    "REZE_RELIC_EXPLOSIVE_BODY.flavor": "",
+
+    "REZE_RELIC_CAREFUL_DISGUISE.title": "Careful Disguise",
+    "REZE_RELIC_CAREFUL_DISGUISE.description": "Reze's clothing used for [gold]Disguise[/gold].",
+    "REZE_RELIC_CAREFUL_DISGUISE.flavor": ""
 }

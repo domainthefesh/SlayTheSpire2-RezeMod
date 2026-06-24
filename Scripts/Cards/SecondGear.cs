@@ -1,3 +1,4 @@
+using System.Linq;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -5,6 +6,8 @@ using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
+using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 
@@ -16,6 +19,7 @@ namespace Reze.Scripts.Cards;
 public class SecondGear : ModCardTemplate
 {
     public override bool GainsBlock => true;
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [ HoverTipFactory.FromPower<BombPower>(), HoverTipFactory.FromPower<BombDemonPower>(), HoverTipFactory.Static(StaticHoverTip.Block) ];
 
     private const int energyCost = 1;
     private const CardType type = CardType.Skill;
@@ -28,6 +32,9 @@ public class SecondGear : ModCardTemplate
         new DynamicVar("BonusDraw", 2m),
         new BlockVar(5m, ValueProp.Move)
     ];
+
+    // 处于炸弹恶魔化时泛黄光
+    protected override bool ShouldGlowGoldInternal => Owner.Creature.GetPower<BombDemonPower>() != null;
 
     public SecondGear() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary) { }
 

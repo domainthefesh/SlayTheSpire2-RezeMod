@@ -3,9 +3,9 @@
   "name": "Reze Mod-蕾塞mod",
   "author": "Halloween",
   "description": "将炸弹恶魔蕾塞加入游戏的mod，包含了蕾塞的卡牌、角色等内容",
-  "version": "1.0",
+  "version": "0.1.0",
   "has_pck": true,   
   "has_dll": true,     
-  "dependencies": [{ "id": "STS2-RitsuLib", "min_version": "0.2.28" }],
+  "dependencies": [{ "id": "STS2-RitsuLib" }],
   "affects_gameplay": true 
 }

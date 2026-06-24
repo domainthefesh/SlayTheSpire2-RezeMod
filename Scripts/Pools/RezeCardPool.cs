@@ -1,10 +1,11 @@
 using Godot;
+using STS2RitsuLib.Scaffolding.Characters;
 using STS2RitsuLib.Scaffolding.Content;
 using STS2RitsuLib.Utils;
 
 namespace Reze.Scripts;
 
-public class RezeCardPool : TypeListCardPoolModel
+public class RezeCardPool : TypeListCardPoolModel, IModColorfulPhilosophersCardPool
 {
     // 卡池的ID。必须唯一防撞车。
     public override string Title => "Reze";

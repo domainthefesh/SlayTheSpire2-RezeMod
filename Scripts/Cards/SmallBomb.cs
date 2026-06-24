@@ -1,8 +1,12 @@
+using System.Collections.Generic;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.HoverTips;
+using Reze.Scripts.CardTags;
+using STS2RitsuLib.CardTags;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 
@@ -11,20 +15,24 @@ namespace Reze.Scripts.Cards;
 // 小炸弹 - 基础技能牌
 // 给予9层炸弹。
 [RegisterCard(typeof(RezeCardPool))]
-
-// 注册成人物起始卡，后面是数量。不需要删除即可。
-[RegisterCharacterStarterCard(typeof(Reze), 1)]
 public class SmallBomb : ModCardTemplate
 {
+    // 卡图资源
+    public override CardAssetProfile AssetProfile => new(
+        PortraitPath: $"res://Reze/images/cards/{GetType().Name}.png"
+    );
+
+    protected override HashSet<CardTag> CanonicalTags => [ RezeTags.Bomb ];
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [ HoverTipFactory.FromPower<BombPower>() ];
     private const int energyCost = 1;
     private const CardType type = CardType.Skill;
-    private const CardRarity rarity = CardRarity.Basic;
+    private const CardRarity rarity = CardRarity.Common;
     private const TargetType targetType = TargetType.AnyEnemy;
     private const bool shouldShowInCardLibrary = true;
 
     // 炸弹层数
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new DynamicVar("Bomb", 9m)
+        new DynamicVar("Bomb", 12m)
     ];
 
     public SmallBomb() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary) { }

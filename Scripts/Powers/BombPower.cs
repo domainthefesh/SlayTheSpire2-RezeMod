@@ -1,17 +1,19 @@
 using Godot;
+using MegaCrit.Sts2.Core.Assets;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Powers;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.ValueProps;
+using STS2RitsuLib.Combat.HealthBars;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
-using MegaCrit.Sts2.Core.ValueProps;
-using MegaCrit.Sts2.Core.Entities.Creatures;
 
 namespace Reze.Scripts;
 
 [RegisterPower]
-public class BombPower : ModPowerTemplate
+public class BombPower : ModPowerTemplate, IHealthBarForecastSource
 {
     // 类型，Buff或Debuff
     public override PowerType Type => PowerType.Debuff;
@@ -19,6 +21,19 @@ public class BombPower : ModPowerTemplate
     public override PowerStackType StackType => PowerStackType.Counter;
 
     public override Color AmountLabelColor => _normalAmountLabelColor;
+
+    // 血条覆盖
+    public IEnumerable<HealthBarForecastSegment> GetHealthBarForecastSegments(HealthBarForecastContext context)
+    {
+        return HealthBarForecasts.Single(
+            context.Creature.GetPowerAmount<BombPower>(),
+            new Color(0.2f, 0.2f, 0.2f), // 纹理不加载先变灰色吧
+            HealthBarForecastGrowthDirection.FromLeft,
+            0,
+            PreloadManager.Cache.GetMaterial("res://Reze/images/materials/bomb_pattern_material.tres")
+        );
+    }
+
     // 图标路径
     /*
     public override PowerAssetProfile AssetProfile => new(

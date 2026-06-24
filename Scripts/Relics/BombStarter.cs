@@ -27,18 +27,36 @@ public class BombStarter : ModRelicTemplate
         BigIconPath: $"res://Reze/images/relics/{GetType().Name}.png"
     );
 
-    // 第二个回合开始时，给予随机敌人6层炸弹
+    // 第二回合：给予全体敌人6层炸弹，进入炸弹恶魔化。
+    // 之后每回合：若不处于炸弹恶魔化，进入炸弹恶魔化。
     public override async Task BeforeSideTurnStart(PlayerChoiceContext choiceContext, CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)
     {
+        if (!participants.Contains(base.Owner.Creature)) return;
         if (Owner.PlayerCombatState == null) return;
-        if (participants.Contains(base.Owner.Creature) && base.Owner.PlayerCombatState.TurnNumber == 2)
+
+        int turnNumber = Owner.PlayerCombatState.TurnNumber;
+
+        if (turnNumber == 2)
         {
-            var aliveEnemies = combatState.HittableEnemies.Where(e => e.IsAlive).ToList();
-            if (aliveEnemies.Count > 0)
+            // 第二回合：给予全体敌人炸弹 + 进入恶魔化
+            Flash();
+
+            int bombAmount = (int)DynamicVars["Bomb"].BaseValue;
+            foreach (var enemy in combatState.HittableEnemies.Where(e => e.IsAlive))
+            {
+                await PowerCmd.Apply<BombPower>(choiceContext, enemy, bombAmount, base.Owner.Creature, null);
+            }
+
+            await PowerCmd.Apply<BombDemonPower>(choiceContext, base.Owner.Creature, 1, base.Owner.Creature, null);
+        }
+        else if (turnNumber > 2)
+        {
+            // 之后每回合：若不处于恶魔化，进入恶魔化
+            var bombDemon = base.Owner.Creature.GetPower<BombDemonPower>();
+            if (bombDemon == null)
             {
                 Flash();
-                var randomEnemy = aliveEnemies[Random.Shared.Next(aliveEnemies.Count)];
-                await PowerCmd.Apply<BombPower>(choiceContext, randomEnemy, (int)DynamicVars["Bomb"].BaseValue, base.Owner.Creature, null);
+                await PowerCmd.Apply<BombDemonPower>(choiceContext, base.Owner.Creature, 1, base.Owner.Creature, null);
             }
         }
     }

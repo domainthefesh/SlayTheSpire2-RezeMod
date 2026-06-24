@@ -1,4 +1,13 @@
 {
     "REZE_KEYWORD_DETONATE.title": "引爆",
-    "REZE_KEYWORD_DETONATE.description": "触发目标身上的[red]炸弹[/red]，造成等同于被引爆[red]炸弹[/red]层数的伤害，并移除对应[red]炸弹[/red]层数。"
+    "REZE_KEYWORD_DETONATE.description": "提前引爆目标的[gold]炸弹[/gold]。",
+
+    "REZE_KEYWORD_DISGUISE.title": "伪装",
+    "REZE_KEYWORD_DISGUISE.description": "在本场游戏中保留。\n回合结束若处于[gold]炸弹恶魔化[/gold]，层数+1。\n伪装>=16：获得[red]低血[/red]。\n伪装>=20：[red]直接死亡[/red]。\n可在营火恢复伪装。",
+
+    "REZE_KEYWORD_HEART_SELECT.title": "心选",
+    "REZE_KEYWORD_HEART_SELECT.description": "回合开始时，若在[gold]抽牌堆[/gold]中，将其放入手牌。",
+
+    "REZE_KEYWORD_MULTIFACET.title": "多面",
+    "REZE_KEYWORD_MULTIFACET.description": "本回合每打出过一种不同类型的牌（攻击/技能/能力），此牌效果+X。"
 }

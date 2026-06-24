@@ -6,7 +6,9 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.ValueProps;
+using Reze.Scripts.Keywords;
 using Reze.Scripts.Powers;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
@@ -14,10 +16,12 @@ using STS2RitsuLib.Scaffolding.Content;
 namespace Reze.Scripts.Cards;
 
 // 无名氏 - 稀有能力牌
-// 获得5点能量，抽五张牌，将两张"快跑！"塞入抽牌堆。给予自身三层天使锁定。
+// 获得5点能量，抽五张牌。
+// 打出前伪装层数小于12层时，获得3层伪装；否则获得3层天使锁定，将四张快跑洗入抽牌堆。
 [RegisterCard(typeof(RezeCardPool))]
 public class JaneDoe : ModCardTemplate
 {
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [ HoverTipFactory.FromKeyword(RezeKeywords.Disguise), HoverTipFactory.FromPower<BombPower>(), HoverTipFactory.FromPower<AngelLockPower>(), HoverTipFactory.FromCard<Run>() ];
     private const int energyCost = 0;
     private const CardType type = CardType.Power;
     private const CardRarity rarity = CardRarity.Rare;
@@ -27,7 +31,9 @@ public class JaneDoe : ModCardTemplate
     protected override IEnumerable<DynamicVar> CanonicalVars => [
         new EnergyVar(5),
         new DynamicVar("Draw", 5m),
-        new DynamicVar("StatusCount", 2m)
+        new DynamicVar("DisguiseGain", 3m),
+        new DynamicVar("AngelLockStacks", 3m),
+        new DynamicVar("RunCount", 4m)
     ];
 
     public JaneDoe() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary) { }
@@ -48,22 +54,37 @@ public class JaneDoe : ModCardTemplate
         int drawAmount = (int)DynamicVars["Draw"].BaseValue;
         await CardPileCmd.Draw(choiceContext, drawAmount, player, true);
 
-        // 将"快跑！"洗入抽牌堆
-        int statusCount = (int)DynamicVars["StatusCount"].BaseValue;
-        List<Run> runCards = new List<Run>();
-        for (int i = 0; i < statusCount; i++)
-        {
-            runCards.Add(combatState.CreateCard<Run>(Owner));
-        }
-        CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardsToCombat(runCards, PileType.Draw, Owner, CardPilePosition.Random));
+        // 检查伪装层数
+        var disguise = player.GetRelic<CarefulDisguise>();
+        int disguiseCount = disguise?.DisguiseCount ?? 0;
 
-        // 给予自身天使锁定
-        await PowerCmd.Apply<AngelLockPower>(choiceContext, Owner.Creature, statusCount, Owner.Creature, this);
+        if (disguiseCount < 12)
+        {
+            // 伪装<12：获得3层伪装
+            if (disguise != null)
+            {
+                int disguiseGain = (int)DynamicVars["DisguiseGain"].BaseValue;
+                disguise.DisguiseCount += disguiseGain;
+            }
+        }
+        else
+        {
+            // 伪装>=12：获得3层天使锁定，将4张快跑洗入抽牌堆
+            int angelLockStacks = (int)DynamicVars["AngelLockStacks"].BaseValue;
+            await PowerCmd.Apply<AngelLockPower>(choiceContext, Owner.Creature, angelLockStacks, Owner.Creature, this);
+
+            int runCount = (int)DynamicVars["RunCount"].BaseValue;
+            List<Run> runCards = new List<Run>();
+            for (int i = 0; i < runCount; i++)
+            {
+                runCards.Add(combatState.CreateCard<Run>(Owner));
+            }
+            CardCmd.PreviewCardPileAdd(await CardPileCmd.AddGeneratedCardsToCombat(runCards, PileType.Draw, Owner, CardPilePosition.Random));
+        }
     }
 
-    // 升级后：天使锁定变为4层
+    // 升级后：无变化（保留原设计灵活性，可后续调整）
     protected override void OnUpgrade()
     {
-        DynamicVars["StatusCount"].UpgradeValueBy(1m);
     }
 }

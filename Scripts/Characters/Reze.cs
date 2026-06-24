@@ -41,20 +41,21 @@ public class Reze : ModCharacterTemplate<RezeCardPool, RezeRelicPool, RezePotion
                 RestSiteAnimPath: "res://Reze/scenes/Reze_character_rest_site.tscn"
             ),
             Ui: new(
-                // 人物头像路径。
-                IconTexturePath: "res://icon.png",
-                // 人物头像2号。
-                // IconPath: "res://scenes/ui/character_icons/ironclad_icon.tscn",
+                 // 对于图片，只要是godot支持的格式都可以，例如png,jpg,svg等等，之后不再说明
+                // 人物头像路径。自适应大小。
+                IconTexturePath: "res://Reze/icon.png",
+               // 游戏左上角头像、角色统计页头像、每日挑战角色头像。这个是场景而不是图片。参考下方附赠资源搭建。
+                IconPath: "res://Reze/scenes/Reze_icon.tscn",
                 // 人物选择背景。
                 CharacterSelectBgPath: "res://Reze/scenes/Reze_bg.tscn",
                 // 人物选择图标。
-                CharacterSelectIconPath: "res://Reze/images/icon/char_select_Reze.png",
+                CharacterSelectIconPath: "res://Reze/images/character/char_select_Reze.png",
                 // 人物选择图标-锁定状态。
-                CharacterSelectLockedIconPath: "res://Reze/images/icon/char_select_Reze_locked.png"
+                CharacterSelectLockedIconPath: "res://Reze/images/character/char_select_Reze_locked.png",
                 // 人物选择过渡动画。
                 // CharacterSelectTransitionPath: "res://materials/transitions/ironclad_transition_mat.tres",
-                // 地图上的角色标记图标、表情轮盘上的角色头像
-                // MapMarkerPath: null
+                // 地图上的角色标记图标、表情轮盘上的角色头像。
+                MapMarkerPath: "res://Reze/icon.png"
             ),
             Vfx: new(
                 // 卡牌拖尾场景。

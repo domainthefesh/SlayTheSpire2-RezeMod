@@ -6,6 +6,8 @@ using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
+using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 
@@ -17,6 +19,7 @@ namespace Reze.Scripts.Cards;
 public class SafeDistance : ModCardTemplate
 {
     public override bool GainsBlock => true;
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [ HoverTipFactory.FromPower<BombPower>(), HoverTipFactory.Static(StaticHoverTip.Block) ];
 
     private const int energyCost = 1;
     private const CardType type = CardType.Skill;
@@ -33,6 +36,9 @@ public class SafeDistance : ModCardTemplate
         new BlockVar(8m, ValueProp.Move),
         new DynamicVar("BonusBlock", 4m)
     ];
+
+    // 任意敌人有炸弹时泛黄光
+    protected override bool ShouldGlowGoldInternal => Owner.Creature.CombatState?.Enemies.Any(e => e.IsAlive && e.GetPower<BombPower>() != null) ?? false;
 
     public SafeDistance() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary) { }
 

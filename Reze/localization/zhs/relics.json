@@ -1,6 +1,6 @@
 {
     "REZE_RELIC_BOMB_STARTER.title": "炸弹启动器",
-    "REZE_RELIC_BOMB_STARTER.description": "进入战斗后的第二个回合，给予[blue]{Bomb}[/blue]层[gold]炸弹[/gold]给随机敌人。",
+    "REZE_RELIC_BOMB_STARTER.description": "第二回合给予全体敌人[blue]{Bomb}[/blue]层[gold]炸弹[/gold]并进入[gold]炸弹恶魔化[/gold]。之后每回合，若不处于[gold]炸弹恶魔化[/gold]，则进入。",
     "REZE_RELIC_BOMB_STARTER.flavor": "IRIS OUT",
 
     "REZE_RELIC_DAISY_FLOWER.title": "雏菊花",
@@ -8,7 +8,7 @@
     "REZE_RELIC_DAISY_FLOWER.flavor": "",
 
     "REZE_RELIC_DEMONS_TONGUE.title": "恶魔之舌",
-    "REZE_RELIC_DEMONS_TONGUE.description": "战斗开始时，进入[gold]炸弹恶魔化[/gold]。",
+    "REZE_RELIC_DEMONS_TONGUE.description": "战斗开始后第一次施加[gold]炸弹[/gold]效果时，给予双倍[gold]炸弹[/gold]。",
     "REZE_RELIC_DEMONS_TONGUE.flavor": "",
 
     "REZE_RELIC_FUTURE_DEVIL.title": "未来恶魔",
@@ -21,6 +21,10 @@
     "REZE_RELIC_POCHITA.flavor": "",
 
     "REZE_RELIC_EXPLOSIVE_BODY.title": "爆亡吾身",
-    "REZE_RELIC_EXPLOSIVE_BODY.description": "每场战斗第2、3、4个回合，每回合给予全体敌人[blue]{Bomb}[/blue]层[gold]炸弹[/gold]。",
-    "REZE_RELIC_EXPLOSIVE_BODY.flavor": ""
+    "REZE_RELIC_EXPLOSIVE_BODY.description": "每场战斗第2、3、4个回合，每回合给予全体敌人[blue]{Bomb}[/blue]层[gold]炸弹[/gold]。\n第二回合进入[gold]炸弹恶魔化[/gold]；之后每回合若不处于[gold]炸弹恶魔化[/gold]则进入。",
+    "REZE_RELIC_EXPLOSIVE_BODY.flavor": "",
+
+    "REZE_RELIC_CAREFUL_DISGUISE.title": "精心伪装",
+    "REZE_RELIC_CAREFUL_DISGUISE.description": "蕾塞用于[gold]伪装[/gold]的衣物。",
+    "REZE_RELIC_CAREFUL_DISGUISE.flavor": ""
 }

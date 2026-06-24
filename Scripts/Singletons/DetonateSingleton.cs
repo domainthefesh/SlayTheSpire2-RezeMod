@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Interop.AutoRegistration;
 using Reze.Scripts;
 using Reze.Scripts.Keywords;
+using Reze.Scripts.Powers;
 using STS2RitsuLib.Models;
 
 namespace Reze.Scripts.Singletons;
@@ -32,6 +33,21 @@ public class DetonateSingleton : HookedSingletonModel
             .FromCard(cardPlay.Card)
             .Targeting(target)
             .Execute(choiceContext);
-        await PowerCmd.Remove(bomb);
+
+        // 检查惊喜炸弹能力
+        var surpriseBomb = cardPlay.Card.Owner.Creature.GetPower<SurpriseBombPower>();
+        int modification = surpriseBomb?.GetDetonateModification() ?? 0;
+
+        switch (modification)
+        {
+            case 1: // 减半
+                await PowerCmd.ModifyAmount(choiceContext, bomb, -(bombAmount / 2), null, null);
+                break;
+            case 2: // 不变
+                break;
+            default: // 正常移除
+                await PowerCmd.Remove(bomb);
+                break;
+        }
     }
 }

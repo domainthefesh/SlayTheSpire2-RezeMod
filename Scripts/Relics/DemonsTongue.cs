@@ -1,16 +1,16 @@
-using System.Collections.Generic;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
-using MegaCrit.Sts2.Core.Localization.DynamicVars;
+using MegaCrit.Sts2.Core.Models;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 
 namespace Reze.Scripts;
 
 // 恶魔之舌 - Uncommon遗物
-// 战斗开始时，进入炸弹恶魔化。
+// 战斗开始后第一次施加炸弹效果时，给予双倍炸弹。
 [RegisterRelic(typeof(RezeRelicPool))]
 public class DemonsTongue : ModRelicTemplate
 {
@@ -22,9 +22,13 @@ public class DemonsTongue : ModRelicTemplate
         BigIconPath: $"res://Reze/images/relics/{GetType().Name}.png"
     );
 
-    public override async Task BeforeCombatStart()
+    // 供 DemonsTongueSingleton 查询
+    public bool HasTriggeredThisCombat { get; set; }
+
+    // 战斗开始时重置
+    public override Task BeforeCombatStart()
     {
-        Flash();
-        await PowerCmd.Apply<BombDemonPower>(new ThrowingPlayerChoiceContext(), base.Owner.Creature, 1, base.Owner.Creature, null);
+        HasTriggeredThisCombat = false;
+        return Task.CompletedTask;
     }
 }

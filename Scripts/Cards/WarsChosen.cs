@@ -4,6 +4,7 @@ using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.MonsterMoves.Intents;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Keywords;
@@ -25,6 +26,10 @@ public class WarsChosen : ModCardTemplate
     // 消耗
     public override HashSet<CardKeyword> CanonicalKeywords => [
         CardKeyword.Exhaust
+    ];
+
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [
+        HoverTipFactory.FromCard<WarWeapon>()
     ];
 
     public WarsChosen() : base(energyCost, type, rarity, targetType, shouldShowInCardLibrary) { }

@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://db334mq6cudr8"]
 
-[ext_resource type="Texture2D" uid="uid://dj5jljg2owd2g" path="res://Reze/images/icon/Reze_sleep.png" id="1_4gate"]
+[ext_resource type="Texture2D" uid="uid://dj5jljg2owd2g" path="res://Reze/images/character/Reze_sleep.png" id="1_4gate"]
 
 [node name="TestCharacterRestSite" type="Node2D"]
 

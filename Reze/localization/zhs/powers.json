@@ -1,45 +1,106 @@
 {
     "REZE_POWER_BOMB_POWER.title": "炸弹",
-    "REZE_POWER_BOMB_POWER.description": "你的下个回合开始时，对目标造成[red]X[/red]点[b]生命流失[/b]并移除。",
-    "REZE_POWER_BOMB_POWER.smartDescription": "你的下个回合开始时，对目标造成[blue]{Amount}[/blue]点[b]生命流失[/b]并移除。",
+    "REZE_POWER_BOMB_POWER.description": "在你的下个回合开始时[gold]引爆[/gold]，使目标失去生命。",
+    "REZE_POWER_BOMB_POWER.smartDescription": "在你的下个回合开始时[gold]引爆[/gold]，使目标失去[blue]{Amount}[/blue]点生命。",
 
     "REZE_POWER_BOMB_DEMON_POWER.title": "炸弹恶魔化",
-    "REZE_POWER_BOMB_DEMON_POWER.description": "进入时及你的每个回合开始时，触发[gold]轰炸显形[/gold]。",
-    "REZE_POWER_BOMB_DEMON_POWER.smartDescription": "进入时及你的每个回合开始时，触发[gold]轰炸显形[/gold]。",
+    "REZE_POWER_BOMB_DEMON_POWER.description": "你的每个回合开始时，获得4层[gold]轰炸[/gold]。\n通过卡牌给予的[gold]炸弹[/gold]层数相应提高。",
+    "REZE_POWER_BOMB_DEMON_POWER.smartDescription": "你的每个回合开始时，获得4层[gold]轰炸[/gold]。\n通过卡牌给予的[gold]炸弹[/gold]层数相应提高。",
 
     "REZE_POWER_BOMBARDMENT_POWER.title": "轰炸",
-    "REZE_POWER_BOMBARDMENT_POWER.description": "通过技能牌给予的[gold]炸弹[/gold]层数提高 X。\n离开[gold]炸弹恶魔化[/gold]时移除。",
-    "REZE_POWER_BOMBARDMENT_POWER.smartDescription": "通过技能牌给予的[gold]炸弹[/gold]层数提高[blue]{Amount}[/blue]。\n离开[gold]炸弹恶魔化[/gold]时移除。",
-
-    "REZE_POWER_IDENTITY_EXPOSED_POWER.title": "身份暴露",
-    "REZE_POWER_IDENTITY_EXPOSED_POWER.description": "处于[gold]炸弹恶魔化[/gold]时，你受到的[red]攻击伤害[/red]提高 50%×层数。\n离开[gold]炸弹恶魔化[/gold]时移除。",
-    "REZE_POWER_IDENTITY_EXPOSED_POWER.smartDescription": "处于[gold]炸弹恶魔化[/gold]时，你受到的[red]攻击伤害[/red]提高 50%×[blue]{Amount}[/blue]。\n离开[gold]炸弹恶魔化[/gold]时移除。",
-
-    "REZE_POWER_MOUSE_IN_CITY_POWER.title": "城市里的老鼠",
-    "REZE_POWER_MOUSE_IN_CITY_POWER.description": "下次进入[gold]炸弹恶魔化[/gold]时，额外获得等同于层数的[gold]身份暴露[/gold]，然后移除。",
-    "REZE_POWER_MOUSE_IN_CITY_POWER.smartDescription": "下次进入[gold]炸弹恶魔化[/gold]时，额外获得[blue]{Amount}[/blue]层[gold]身份暴露[/gold]，然后移除。",
+    "REZE_POWER_BOMBARDMENT_POWER.description": "通过卡牌给予的[gold]炸弹[/gold]层数提高 X。\n离开[gold]炸弹恶魔化[/gold]时移除。",
+    "REZE_POWER_BOMBARDMENT_POWER.smartDescription": "通过卡牌给予的[gold]炸弹[/gold]层数提高[blue]{Amount}[/blue]。\n离开[gold]炸弹恶魔化[/gold]时移除。",
 
     "REZE_POWER_FIREWORKS_FESTIVAL_POWER.title": "烟火大会",
-    "REZE_POWER_FIREWORKS_FESTIVAL_POWER.description": "进入[gold]炸弹恶魔化[/gold]时，给予所有敌人[gold]炸弹[/gold]和[gold]虚弱[/gold]。\n离开[gold]炸弹恶魔化[/gold]时，抽两张牌。",
-    "REZE_POWER_FIREWORKS_FESTIVAL_POWER.smartDescription": "进入[gold]炸弹恶魔化[/gold]时，给予所有敌人[blue]{Bomb}[/blue]层[gold]炸弹[/gold]和[blue]{Weak}[/blue]层[gold]虚弱[/gold]。\n离开[gold]炸弹恶魔化[/gold]时，抽两张牌。",
+    "REZE_POWER_FIREWORKS_FESTIVAL_POWER.description": "回合开始时，将一张[gold]烟花[/gold]放入手牌。\n退出[gold]炸弹恶魔化[/gold]时，给予敌方全体[gold]虚弱[/gold]。",
+    "REZE_POWER_FIREWORKS_FESTIVAL_POWER.smartDescription": "回合开始时，将一张[gold]烟花[/gold]放入手牌。\n退出[gold]炸弹恶魔化[/gold]时，给予敌方全体[blue]{Weak}[/blue]层[gold]虚弱[/gold]。",
 
-    "REZE_POWER_OVERSATURATED_BOMBARDMENT_POWER.title": "过饱和轰炸",
-    "REZE_POWER_OVERSATURATED_BOMBARDMENT_POWER.description": "处于[gold]炸弹恶魔化[/gold]时，每回合额外触发1次[gold]轰炸显形[/gold]。",
-    "REZE_POWER_OVERSATURATED_BOMBARDMENT_POWER.smartDescription": "处于[gold]炸弹恶魔化[/gold]时，每回合额外触发1次[gold]轰炸显形[/gold]。",
+    "REZE_POWER_RELENTLESS_BOMBARDMENT_POWER.title": "狂轰滥炸",
+    "REZE_POWER_RELENTLESS_BOMBARDMENT_POWER.description": "[gold]炸弹恶魔化[/gold]时，每回合额外触发1次[gold]轰炸连绵[/gold]。\n每2回合结束时，[gold]伪装[/gold]+1。",
+    "REZE_POWER_RELENTLESS_BOMBARDMENT_POWER.smartDescription": "[gold]炸弹恶魔化[/gold]时，每回合额外触发1次[gold]轰炸连绵[/gold]。\n每2回合结束时，[gold]伪装[/gold]+1。",
 
     "REZE_POWER_ARSENAL_FORM_POWER.title": "兵器形态",
-    "REZE_POWER_ARSENAL_FORM_POWER.description": "在[gold]炸弹恶魔化[/gold]状态下，[gold]身份暴露[/gold]不再使你受到额外伤害。[gold]轰炸[/gold]基于层数增加的炸弹变为2倍。",
-    "REZE_POWER_ARSENAL_FORM_POWER.smartDescription": "在[gold]炸弹恶魔化[/gold]状态下，[gold]身份暴露[/gold]不再使你受到额外伤害。[gold]轰炸[/gold]基于层数增加的炸弹变为2倍。",
+    "REZE_POWER_ARSENAL_FORM_POWER.description": "在[gold]炸弹恶魔化[/gold]状态下，不再叠加[gold]伪装[/gold]层数。\n每回合第一张[gold]炸弹牌[/gold]可以免费打出。",
+    "REZE_POWER_ARSENAL_FORM_POWER.smartDescription": "在[gold]炸弹恶魔化[/gold]状态下，不再叠加[gold]伪装[/gold]层数。\n每回合第一张[gold]炸弹牌[/gold]可以免费打出。",
 
     "REZE_POWER_ANGEL_LOCK_POWER.title": "天使锁定",
-    "REZE_POWER_ANGEL_LOCK_POWER.description": "回合结束时降低一层。层数归零时，持有者[red]死亡[/red]。",
-    "REZE_POWER_ANGEL_LOCK_POWER.smartDescription": "回合结束时降低一层。层数归零时，持有者[red]死亡[/red]。当前[blue]{Amount}[/blue]层。",
+    "REZE_POWER_ANGEL_LOCK_POWER.description": "回合结束时降低一层。\n层数归零时，持有者[red]死亡[/red]。",
+    "REZE_POWER_ANGEL_LOCK_POWER.smartDescription": "回合结束时降低一层。\n层数归零时，持有者[red]死亡[/red]。当前[blue]{Amount}[/blue]层。",
 
-    "REZE_POWER_WIND_AND_RAIN_OBEY_POWER.title": "风雨为仆",
-    "REZE_POWER_WIND_AND_RAIN_OBEY_POWER.description": "本回合[gold]技能牌[/gold]的能耗-1。每打出一张[gold]技能牌[/gold]，获得格挡。回合结束时移除。",
-    "REZE_POWER_WIND_AND_RAIN_OBEY_POWER.smartDescription": "本回合[gold]技能牌[/gold]的能耗-1。每打出一张[gold]技能牌[/gold]，获得[blue]{Amount}[/blue]点格挡。回合结束时移除。",
+    "REZE_POWER_CURVATURE_BUBBLE_POWER.title": "曲率泡",
+    "REZE_POWER_CURVATURE_BUBBLE_POWER.description": "本回合[gold]技能牌[/gold]的能耗-1。\n每打出一张[gold]技能牌[/gold]，获得[gold]格挡[/gold]。\n回合结束时移除。",
+    "REZE_POWER_CURVATURE_BUBBLE_POWER.smartDescription": "本回合[gold]技能牌[/gold]的能耗-1。\n每打出一张[gold]技能牌[/gold]，获得[blue]{Amount}[/blue]点[gold]格挡[/gold]。\n回合结束时移除。",
 
-    "REZE_POWER_HEART_OF_BOMB_DEMON_POWER.title": "炸弹恶魔的心脏",
-    "REZE_POWER_HEART_OF_BOMB_DEMON_POWER.description": "每打出一张牌，给予所有敌人（2+[gold]能力层数[/gold]）层[gold]炸弹[/gold]。回合结束时增加一层。",
-    "REZE_POWER_HEART_OF_BOMB_DEMON_POWER.smartDescription": "每打出一张牌，给予所有敌人（2+[blue]{Amount}[/blue]）层[gold]炸弹[/gold]。回合结束时增加一层。"
+    "REZE_POWER_HEART_OF_BOMB_POWER.title": "炸弹之心",
+    "REZE_POWER_HEART_OF_BOMB_POWER.description": "每打出一张牌，给予所有敌人（2+[gold]能力层数[/gold]）层[gold]炸弹[/gold]。\n回合结束时增加一层。",
+    "REZE_POWER_HEART_OF_BOMB_POWER.smartDescription": "每打出一张牌，给予所有敌人（2+[blue]{Amount}[/blue]）层[gold]炸弹[/gold]。\n回合结束时增加一层。",
+
+    "REZE_POWER_LOW_HEALTH_POWER.title": "低血",
+    "REZE_POWER_LOW_HEALTH_POWER.description": "回合开始时，能量-1。",
+    "REZE_POWER_LOW_HEALTH_POWER.smartDescription": "回合开始时，能量-1。",
+
+    "REZE_POWER_SMOKESCREEN_POWER.title": "硝烟屏障",
+    "REZE_POWER_SMOKESCREEN_POWER.description": "每打出2张[gold]炸弹牌[/gold]，获得[gold]格挡[/gold]。",
+    "REZE_POWER_SMOKESCREEN_POWER.smartDescription": "每打出2张[gold]炸弹牌[/gold]，获得[blue]{Amount}[/blue]点[gold]格挡[/gold]。",
+
+    "REZE_POWER_DISGUISE_WARNING_POWER.title": "伪装临界",
+    "REZE_POWER_DISGUISE_WARNING_POWER.description": "[gold]伪装[/gold]即将暴露！下回合若层数达到20，将[red]死亡[/red]。",
+    "REZE_POWER_DISGUISE_WARNING_POWER.smartDescription": "[gold]伪装[/gold]即将暴露！下回合若层数达到20，将[red]死亡[/red]。",
+
+    "REZE_POWER_HEAT_WAVE_POWER.title": "热浪",
+    "REZE_POWER_HEAT_WAVE_POWER.description": "造成伤害-30%。\n层数超过2层时，回合开始时[red]晕眩[/red]并清除所有层数。",
+    "REZE_POWER_HEAT_WAVE_POWER.smartDescription": "造成伤害-30%。当前[blue]{Amount}[/blue]层。\n层数超过2层时，回合开始时[red]晕眩[/red]并清除所有层数。",
+
+    "REZE_POWER_TOKYO_HEAT_POWER.title": "东京热",
+    "REZE_POWER_TOKYO_HEAT_POWER.description": "回合开始时，使全体敌人获得[gold]热浪[/gold]。",
+    "REZE_POWER_TOKYO_HEAT_POWER.smartDescription": "回合开始时，使全体敌人获得[blue]{Amount}[/blue]层[gold]热浪[/gold]。",
+
+    "REZE_POWER_DEDICATION_POWER.title": "倾心",
+    "REZE_POWER_DEDICATION_POWER.description": "回合结束时，选择[gold]弃牌堆[/gold]中的一张牌，将其放入[gold]抽牌堆[/gold]。",
+    "REZE_POWER_DEDICATION_POWER.smartDescription": "回合结束时，选择[gold]弃牌堆[/gold]中的一张牌，将其放入[gold]抽牌堆[/gold]。",
+    "REZE_POWER_DEDICATION_POWER.selectionScreenPrompt": "选择一张牌",
+
+    "REZE_POWER_SURPRISE_BOMB_POWER.title": "惊喜炸弹",
+    "REZE_POWER_SURPRISE_BOMB_POWER.description": "每回合第一次[gold]引爆[/gold]时，[gold]炸弹[/gold]层数减半而非去除。",
+    "REZE_POWER_SURPRISE_BOMB_POWER.smartDescription": "每回合第一次[gold]引爆[/gold]时，[gold]炸弹[/gold]层数减半而非去除。",
+
+    "REZE_POWER_PERFORMANCE_POWER.title": "表演",
+    "REZE_POWER_PERFORMANCE_POWER.description": "回合开始时：[gold]伪装<10[/gold]：获得一张其他角色的随机攻击牌；[gold]伪装>10[/gold]：获得一张[gold]炸弹牌[/gold]。免费打出。",
+    "REZE_POWER_PERFORMANCE_POWER.smartDescription": "回合开始时：[gold]伪装<10[/gold]：获得一张其他角色的随机攻击牌；[gold]伪装>10[/gold]：获得一张[gold]炸弹牌[/gold]。免费打出。",
+
+    "REZE_POWER_TEMP_BOMBARDMENT_POWER.title": "临时轰炸",
+    "REZE_POWER_TEMP_BOMBARDMENT_POWER.description": "通过卡牌给予的[gold]炸弹[/gold]层数提高[blue]{Amount}[/blue]。\n回合结束时移除。",
+    "REZE_POWER_TEMP_BOMBARDMENT_POWER.smartDescription": "通过卡牌给予的[gold]炸弹[/gold]层数提高[blue]{Amount}[/blue]。\n回合结束时移除。",
+
+    "REZE_POWER_NUCLEAR_BOMB_POWER.title": "核弹",
+    "REZE_POWER_NUCLEAR_BOMB_POWER.description": "每回合开始时，获得[gold]炸弹[/gold]和[gold]中毒[/gold]。",
+    "REZE_POWER_NUCLEAR_BOMB_POWER.smartDescription": "每回合开始时，获得[blue]{Amount}[/blue]层[gold]炸弹[/gold]和[gold]中毒[/gold]。",
+
+    "REZE_POWER_HEART_FLOW_POWER.title": "心流",
+    "REZE_POWER_HEART_FLOW_POWER.description": "打出[gold]心选牌[/gold]时，将其0费复制品放入[gold]抽牌堆[/gold]。",
+    "REZE_POWER_HEART_FLOW_POWER.smartDescription": "打出[gold]心选牌[/gold]时，将其0费复制品放入[gold]抽牌堆[/gold]。剩余[blue]{Amount}[/blue]次。",
+
+    "REZE_POWER_DEMON_AURA_POWER.title": "恶魔之气",
+    "REZE_POWER_DEMON_AURA_POWER.description": "回合开始时额外获得1点[gold]能量[/gold]，抽一张牌。",
+    "REZE_POWER_DEMON_AURA_POWER.smartDescription": "回合开始时额外获得[blue]{Amount}[/blue]点[gold]能量[/gold]，抽一张牌。",
+
+    "REZE_POWER_CASUAL_LISTENING_POWER.title": "随心一听",
+    "REZE_POWER_CASUAL_LISTENING_POWER.description": "回合开始时，将随机[gold]心选牌[/gold]加入[gold]抽牌堆[/gold]，加入的牌获得[gold]虚无[/gold]。",
+    "REZE_POWER_CASUAL_LISTENING_POWER.smartDescription": "回合开始时，将[blue]{Amount}[/blue]张随机[gold]心选牌[/gold]加入[gold]抽牌堆[/gold]，加入的牌获得[gold]虚无[/gold]。",
+
+    "REZE_POWER_CHAOTIC_NIGHT_POWER.title": "混乱夜晚",
+    "REZE_POWER_CHAOTIC_NIGHT_POWER.description": "回合开始时消耗一张牌。若为[gold]炸弹牌[/gold]，先打出后消耗。",
+    "REZE_POWER_CHAOTIC_NIGHT_POWER.smartDescription": "回合开始时消耗一张牌。若为[gold]炸弹牌[/gold]，先打出后消耗。",
+
+    "REZE_POWER_CITY_MOUSE_POWER.title": "城中之鼠",
+    "REZE_POWER_CITY_MOUSE_POWER.description": "每回合首次打出[gold]技能牌[/gold]获得[gold]活力[/gold]，打出[gold]攻击牌[/gold]获得[gold]临时敏捷[/gold]，打出[gold]能力牌[/gold]给予敌方全体[gold]炸弹[/gold]。",
+    "REZE_POWER_CITY_MOUSE_POWER.smartDescription": "每回合首次打出[gold]技能牌[/gold]获得[blue]{Amount}[/blue]点[gold]活力[/gold]，打出[gold]攻击牌[/gold]获得[blue]{Amount}[/blue]点[gold]临时敏捷[/gold]，打出[gold]能力牌[/gold]给予敌方全体[blue]{Amount}[/blue]点[gold]炸弹[/gold]。",
+
+    "REZE_POWER_NO_RETREAT_POWER.title": "无路可退",
+    "REZE_POWER_NO_RETREAT_POWER.description": "回合结束时，对随机敌人打出手牌中的所有[gold]炸弹牌[/gold]。",
+    "REZE_POWER_NO_RETREAT_POWER.smartDescription": "回合结束时，对随机敌人打出手牌中的所有[gold]炸弹牌[/gold]。",
+
+    "REZE_POWER_DOMINANCE_PACT_POWER.title": "支配契约",
+    "REZE_POWER_DOMINANCE_PACT_POWER.description": "意图被锁定，无法转换。",
+    "REZE_POWER_DOMINANCE_PACT_POWER.smartDescription": "意图被锁定，无法转换。剩余[blue]{Amount}[/blue]回合。"
 }

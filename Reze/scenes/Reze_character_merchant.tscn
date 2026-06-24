@@ -1,6 +1,6 @@
 [gd_scene load_steps=2 format=3 uid="uid://dpcs6t1lsg8xs"]
 
-[ext_resource type="Texture2D" uid="uid://b5pay4exekawa" path="res://Reze/images/icon/Reze_character.png" id="1_rtgu1"]
+[ext_resource type="Texture2D" uid="uid://b5pay4exekawa" path="res://Reze/images/character/Reze_character.png" id="1_rtgu1"]
 
 [node name="RezeMerchant" type="Node2D"]
 

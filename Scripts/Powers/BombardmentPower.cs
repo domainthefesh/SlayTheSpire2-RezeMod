@@ -23,8 +23,7 @@ public class BombardmentPower : ModPowerTemplate
     );
 */
     // 供卡牌查询：施加 BombPower 时叠加此值
-    // 兵器形态：轰炸基于层数增加的炸弹变为2倍
-    public int BonusAmount => Amount * ArsenalFormPower.GetBombardmentMultiplier(Owner);
+    public int BonusAmount => Amount;
 
     // 防御性自检：宿主已无 BombDemonPower 时自动移除
    public override async Task AfterSideTurnStart(CombatSide side, IReadOnlyList<Creature> participants, ICombatState combatState)

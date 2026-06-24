@@ -1,0 +1,10 @@
+{
+    "REZE_KEYWORD_DETONATE.title": "Detonate",
+    "REZE_KEYWORD_DETONATE.description": "Prematurely detonate the target's [gold]Bomb[/gold].",
+
+    "REZE_KEYWORD_DISGUISE.title": "Disguise",
+    "REZE_KEYWORD_DISGUISE.description": "Persists for the entire run.\n+1 at end of turn if in [gold]Bomb Demonization[/gold].\nDisguise>=16: gain [red]Low Health[/red]. Disguise>=20: [red]die[/red].\nCan be restored at Rest Sites.",
+
+    "REZE_KEYWORD_HEART_SELECT.title": "Heart Select",
+    "REZE_KEYWORD_HEART_SELECT.description": "At the start of turn, if in [gold]draw pile[/gold], add it to hand."
+}

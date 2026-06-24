@@ -1,9 +1,13 @@
+using System.Collections.Generic;
 using System.Threading.Tasks;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
 using MegaCrit.Sts2.Core.ValueProps;
+using MegaCrit.Sts2.Core.HoverTips;
+using Reze.Scripts.CardTags;
+using STS2RitsuLib.CardTags;
 using STS2RitsuLib.Interop.AutoRegistration;
 using STS2RitsuLib.Scaffolding.Content;
 
@@ -12,11 +16,12 @@ namespace Reze.Scripts.Cards;
 // 注册卡牌到角色池。
 [RegisterCard(typeof( RezeCardPool))]
 // 注册成人物起始卡，后面是数量。
-[RegisterCharacterStarterCard(typeof(Reze), 5)]
+[RegisterCharacterStarterCard(typeof(Reze), 4)]
 public class RezeStrike : ModCardTemplate
 {
     // 这个属性表示这张牌的标签，这里我们给它添加了Strike标签，方便后续进行标签相关的效果编写。
-    protected override HashSet<CardTag> CanonicalTags => new HashSet<CardTag> { CardTag.Strike };
+    protected override HashSet<CardTag> CanonicalTags => new HashSet<CardTag> { CardTag.Strike, RezeTags.Bomb };
+    protected override IEnumerable<IHoverTip> AdditionalHoverTips => [ HoverTipFactory.FromPower<BombPower>() ];
     // 基础耗能
     private const int energyCost = 1;
     // 卡牌类型
@@ -33,9 +38,9 @@ public class RezeStrike : ModCardTemplate
         PortraitPath: $"res://Reze/images/cards/{GetType().Name}.png"
     );
 
-    // 卡牌基础数值：4点伤害 + 3层炸弹
+    // 卡牌基础数值：5点伤害 + 3层炸弹
     protected override IEnumerable<DynamicVar> CanonicalVars => [
-        new DamageVar(4, ValueProp.Move),
+        new DamageVar(5, ValueProp.Move),
         new DynamicVar("Bomb", 3m)
     ];
 
@@ -62,10 +67,10 @@ public class RezeStrike : ModCardTemplate
         await PowerCmd.Apply<BombPower>(choiceContext, cardPlay.Target!, bombAmount, Owner.Creature, this);
     }
 
-    // 升级后的效果逻辑：+3伤害，+2炸弹
+    // 升级后的效果逻辑：+2伤害，+1炸弹
     protected override void OnUpgrade()
     {
-        DynamicVars.Damage.UpgradeValueBy(3);
-        DynamicVars["Bomb"].UpgradeValueBy(2m);
+        DynamicVars.Damage.UpgradeValueBy(2);
+        DynamicVars["Bomb"].UpgradeValueBy(1m);
     }
 }

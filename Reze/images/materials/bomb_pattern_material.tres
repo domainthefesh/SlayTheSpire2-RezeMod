@@ -1,0 +1,152 @@
+[gd_resource type="ShaderMaterial" load_steps=3 format=3 uid="uid://cd6civoxsiwx7"]
+
+[ext_resource type="Texture2D" uid="uid://y1oknk8v1x68" path="res://Reze/images/texture/bomb_pattern_new.png" id="1_rg2sb"]
+
+[sub_resource type="Shader" id="Shader_1"]
+code = "shader_type canvas_item;
+
+uniform sampler2D pattern_texture : source_color, repeat_enable, filter_nearest;
+
+// 图案每一格的像素大小。
+// 数值越小，图案越密；数值越大，图案越大。
+uniform vec2 pattern_tile_px = vec2(64.0, 64.0);
+
+// 图案偏移。
+uniform vec2 pattern_offset_px = vec2(0.0, 0.0);
+
+// 金属暗部颜色。
+uniform vec4 metal_dark : source_color = vec4(0.10, 0.11, 0.12, 1.0);
+
+// 金属中间色。
+uniform vec4 metal_mid : source_color = vec4(0.42, 0.44, 0.46, 1.0);
+
+// 金属亮部颜色。
+uniform vec4 metal_light : source_color = vec4(0.85, 0.88, 0.92, 1.0);
+
+// 原图案影响强度。
+uniform float pattern_strength : hint_range(0.0, 2.0) = 1.0;
+
+// 金属整体对比度。
+uniform float metal_contrast : hint_range(0.5, 4.0) = 2.0;
+
+// 拉丝条纹强度。
+uniform float brushed_strength : hint_range(0.0, 1.0) = 0.35;
+
+// 拉丝条纹密度。
+uniform float brushed_scale = 0.08;
+
+// 主高光强度。
+uniform float shine_strength : hint_range(0.0, 3.0) = 1.4;
+
+// 主高光宽度。
+uniform float shine_width : hint_range(0.01, 0.5) = 0.12;
+
+// 主高光移动速度。
+// 设为 0.0 就是静态金属光。
+uniform float shine_speed = 0.35;
+
+// 高光方向。
+uniform vec2 shine_direction = vec2(0.7, -0.45);
+
+// 边缘亮度，让材质更硬。
+uniform float rim_strength : hint_range(0.0, 1.0) = 0.25;
+
+varying vec2 local_pos;
+
+void vertex() {
+    local_pos = VERTEX;
+}
+
+float band_light(vec2 p, vec2 dir, float width, float speed) {
+    dir = normalize(dir);
+
+    float v = dot(p / 220.0, dir) + TIME * speed;
+    float d = abs(fract(v) - 0.5) * 2.0;
+
+    return smoothstep(width, 0.0, d);
+}
+
+void fragment() {
+    vec2 pattern_uv = (local_pos + pattern_offset_px) / pattern_tile_px;
+
+    vec4 pattern_tex = texture(pattern_texture, pattern_uv);
+
+    float pattern_gray = dot(pattern_tex.rgb, vec3(0.299, 0.587, 0.114));
+
+    // 加强原图案黑白对比。
+    pattern_gray = clamp((pattern_gray - 0.5) * metal_contrast + 0.5, 0.0, 1.0);
+
+    // 让原图案参与金属明暗。
+    float metal_value = mix(0.45, pattern_gray, pattern_strength);
+
+    // 拉丝金属条纹。
+    float brushed = sin((local_pos.x + local_pos.y * 0.35) * brushed_scale);
+    brushed = brushed * 0.5 + 0.5;
+    brushed = mix(1.0 - brushed_strength, 1.0 + brushed_strength, brushed);
+
+    metal_value *= brushed;
+    metal_value = clamp(metal_value, 0.0, 1.0);
+
+    // 基础灰色金属色。
+    vec3 base_color;
+
+    if (metal_value < 0.5) {
+        base_color = mix(metal_dark.rgb, metal_mid.rgb, metal_value * 2.0);
+    } else {
+        base_color = mix(metal_mid.rgb, metal_light.rgb, (metal_value - 0.5) * 2.0);
+    }
+
+    // 主扫光。
+    float shine = band_light(
+        local_pos,
+        shine_direction,
+        shine_width,
+        shine_speed
+    );
+
+    // 更窄的二次高光。
+    float sharp_shine = band_light(
+        local_pos + vec2(45.0, 23.0),
+        vec2(-shine_direction.y, shine_direction.x),
+        shine_width * 0.35,
+        -shine_speed * 1.7
+    );
+
+    shine = shine * shine_strength + sharp_shine * shine_strength * 0.55;
+
+    // 边缘高光，增加金属硬质感。
+    vec2 centered_uv = UV * 2.0 - 1.0;
+    float rim = smoothstep(0.55, 1.0, length(centered_uv)) * rim_strength;
+
+    vec3 final_color = base_color;
+
+    // 金属反光：不是简单变白，而是偏冷灰白。
+    final_color += metal_light.rgb * shine;
+    final_color += metal_light.rgb * rim;
+
+    // 防止过曝太严重。
+    final_color = clamp(final_color, 0.0, 1.0);
+
+    float mask_alpha = texture(TEXTURE, UV).a;
+
+    COLOR = vec4(final_color, pattern_tex.a * mask_alpha);
+}
+"
+
+[resource]
+shader = SubResource("Shader_1")
+shader_parameter/pattern_texture = ExtResource("1_rg2sb")
+shader_parameter/pattern_tile_px = Vector2(64, 64)
+shader_parameter/pattern_offset_px = Vector2(0, 0)
+shader_parameter/metal_dark = Color(0.1, 0.11, 0.12, 1)
+shader_parameter/metal_mid = Color(0.42, 0.44, 0.46, 1)
+shader_parameter/metal_light = Color(0.85, 0.88, 0.92, 1)
+shader_parameter/pattern_strength = 1.0
+shader_parameter/metal_contrast = 2.0
+shader_parameter/brushed_strength = 0.35
+shader_parameter/brushed_scale = 0.08
+shader_parameter/shine_strength = 1.4
+shader_parameter/shine_width = 0.12
+shader_parameter/shine_speed = 0.35
+shader_parameter/shine_direction = Vector2(0.7, -0.45)
+shader_parameter/rim_strength = 0.25
